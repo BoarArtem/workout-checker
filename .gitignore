@@ -1,0 +1,14 @@
+.idea
+.venv
+__pycache__/
+*.pyc
+*.cache
+*.pt
+*.part
+runs/
+data/
+img/*.mp4
+img/*.mov
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
